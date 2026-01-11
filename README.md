@@ -1,4 +1,4 @@
-# Connecting backend and frontend
+# Connecting backend and Frontend
 
 It is simple MERN project where you can learn how to connect backend and frontend with simple task list app. You will learn using axios and cors libraries to connect frontend with backend
 
